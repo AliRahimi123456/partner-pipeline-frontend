@@ -5,7 +5,9 @@ import { BrowserRouter } from "react-router-dom";
 import "./global/default.css";
 import { client } from "./store";
 import { ThemeProvider } from "./components/theme-provider";
-import App from "./components/App";
+// import App from "./components/App";
+import Navigation from "./Navigation";
+
 
 
 (async function boot() {
@@ -15,7 +17,7 @@ import App from "./components/App";
       <ThemeProvider defaultTheme="dark" storageKey="vite-ui-theme">
         <ApolloProvider client={client}>
           <BrowserRouter>
-            <App />
+            <Navigation />
           </BrowserRouter>
         </ApolloProvider>
       </ThemeProvider>
