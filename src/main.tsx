@@ -9,14 +9,18 @@ import { ThemeProvider } from "./components/theme-provider";
 import Navigation from "./Navigation";
 
 
-ReactDOM.createRoot(document.getElementById("root")!).render(
-  <React.StrictMode>
-    <ThemeProvider defaultTheme="dark" storageKey="vite-ui-theme">
-      <ApolloProvider client={client}>
-        <BrowserRouter>
-          <Navigation />
-        </BrowserRouter>
-      </ApolloProvider>
-    </ThemeProvider>
-  </React.StrictMode>
-);
+
+(async function boot() {
+
+  ReactDOM.createRoot(document.getElementById("root")!).render(
+    <React.StrictMode>
+      <ThemeProvider defaultTheme="dark" storageKey="vite-ui-theme">
+        <ApolloProvider client={client}>
+          <BrowserRouter>
+            <Navigation />
+          </BrowserRouter>
+        </ApolloProvider>
+      </ThemeProvider>
+    </React.StrictMode>
+  );
+})();
